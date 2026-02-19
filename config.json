@@ -1,0 +1,11 @@
+{
+  "target_directory": "test_files",
+  "file_extension": ".txt",
+  "prefix": "document_",
+  "suffix": "",
+  "replace_text": "",
+  "replace_with": "",
+  "add_numbering": true,
+  "number_padding": 3,
+  "dry_run": false
+}
